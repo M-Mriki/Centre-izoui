@@ -1,0 +1,13 @@
+SITE CENTRE DENTAIRE IZOUI - DR BOUCHRA IZOUI, TEMARA (prune / lavande / blanc rosé)
+Rempli d'après son Instagram : nom, Témara, fixe 05 37 40 58 81, services (chirurgie,
+implantologie, pathologie orale, dents de sagesse, esthétique), Instagram, lien Google Maps.
+
+A COMPLETER :
+1. Numéro mobile / WhatsApp : tronqué sur Instagram (06 56 30...). Entrez-le dans
+   js/main.js (CONFIG.whatsapp = '2126XXXXXXXX'). Tant qu'il est vide, le formulaire
+   n'envoie rien et invite le visiteur à appeler le 05 37 40 58 81.
+2. Adresse exacte et horaires : non fournis. Collez l'iframe Google Maps ("Partager >
+   Intégrer une carte") à la place de l'iframe de la section contact.
+3. Remplacez https://www.votre-domaine.ma/ (index.html, robots.txt, sitemap.xml).
+4. Photos : remplacez les photos Unsplash par ses vraies photos (avec son accord).
+5. Ajoutez de vrais avis Google.
